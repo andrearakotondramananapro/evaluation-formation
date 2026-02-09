@@ -77,7 +77,7 @@ npx expo start --ios
 ## 📁 Structure du Projet
 
 ```
-AllPro/
+EvaluationFormation/
 ├── App.js                      # Point d'entrée + Navigation
 ├── screens/                    # Écrans de l'app
 │   ├── LoginScreen.js          # Connexion (email/password)
